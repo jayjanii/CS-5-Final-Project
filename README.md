@@ -1,9 +1,18 @@
 # Olympic Swimming Predictions
 
+
+
 ## Project Overview
 This project aims to predict top times for Olympic swimming events using various machine learning regression algorithms. By analyzing a dataset covering over a century of Olympic swimming history, the project explores patterns and trends in swimming performance to forecast winning times for future events.
 
 This was developed as the final project for CS 5 - Spring 2024.
+
+## A Peek at the Dataset
+<img width="1450" height="630" alt="image" src="https://github.com/user-attachments/assets/a069c8eb-d5f0-41ff-96f8-9ba0b8c7d05c" />
+
+## Brief Result Overview
+<img width="1333" height="433" alt="image" src="https://github.com/user-attachments/assets/cc10de5b-4cd5-4dd7-96b7-0beeee27770b" />
+
 
 ## Data Description
 The dataset `olympic_results_modifiedv4.csv` includes 1,650 historical Olympic swimming results with the following features:
