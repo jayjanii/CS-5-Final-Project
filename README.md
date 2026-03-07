@@ -53,7 +53,3 @@ To run the notebook, you will need Python and the following libraries:
 2. Ensure `olympic_results_modifiedv4.csv` is in the same directory.
 3. Run the cells sequentially to train the models and visualize the results.
 4. Use the interactive widgets to predict winning times for specific events and years.
-
-## Author
-**Jay Jani**
-CS 5 - Spring 2024
