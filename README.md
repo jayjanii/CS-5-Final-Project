@@ -7,7 +7,7 @@ This project aims to predict top times for Olympic swimming events using various
 
 This was developed as the final project for CS 5 - Spring 2024.
 
-## A Peek at the Dataset
+## A Glance at the Dataset
 <img width="1450" height="630" alt="image" src="https://github.com/user-attachments/assets/a069c8eb-d5f0-41ff-96f8-9ba0b8c7d05c" />
 
 ## Brief Result Overview
